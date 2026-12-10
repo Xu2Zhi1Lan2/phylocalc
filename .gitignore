@@ -1,0 +1,10 @@
+.Rhistory
+*.RData
+*.rda
+*.rds
+*.o
+*.dll
+*.so
+*.tar.gz
+/*.Rcheck/
+/phylocalc_report.html

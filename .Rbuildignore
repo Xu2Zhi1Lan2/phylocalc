@@ -1,0 +1,6 @@
+^[.]Rhistory$
+^[.]gitignore$
+^R/[.]Rhistory$
+^phylocalc_report[.](Rmd|html)$
+^tests/(benchmark_|dgp_sanity_check|sanity_check)
+^tools/load-prototype[.]R$

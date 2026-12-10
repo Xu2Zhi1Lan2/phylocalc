@@ -1,0 +1,31 @@
+Package: phylocalc
+Type: Package
+Title: Phylogenetic Diversity Using Compressed Trees
+Version: 0.1.0
+Authors@R: c(
+    person("phylocalc contributors", role = "aut"),
+    person("Xu2Zhi1Lan2", email = "139531981+Xu2Zhi1Lan2@users.noreply.github.com",
+        role = "cre"))
+Description: Calculates Faith phylogenetic diversity, phylogenetic Hill
+    numbers, and UniFrac distances for abundance data. The implementation
+    compresses paths of constant descendant abundance to compute these
+    indices on smaller trees without changing their mathematical definitions.
+    It also exposes the compressed trees for custom calculations.
+License: file LICENSE
+URL: https://github.com/Xu2Zhi1Lan2/phylocalc
+BugReports: https://github.com/Xu2Zhi1Lan2/phylocalc/issues
+Encoding: UTF-8
+Imports:
+    ape,
+    Matrix,
+    methods,
+    Rcpp,
+    stats,
+    utils
+LinkingTo:
+    Rcpp
+Suggests:
+    phyloseq
+SystemRequirements: C++17, OpenMP (optional)
+Roxygen: list(markdown = TRUE)
+RoxygenNote: 7.3.2
